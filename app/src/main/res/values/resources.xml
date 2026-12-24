@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">דרכונט</string>
+    <color name="cover">#17264A</color>
+    <style name="Theme.Darkonet" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/cover</item>
+    </style>
+</resources>

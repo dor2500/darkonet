@@ -1,0 +1,10 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+*.jks
+*.keystore
+*.apk
+__pycache__/
+# The release APK is attached to the GitHub release instead.
+/release/

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Cleartext is on purpose: the probes look for tampering in plain HTTP, and hotspot login pages use it.
+         Only system CAs count, so a certificate added to the phone cannot hide an interception. -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
