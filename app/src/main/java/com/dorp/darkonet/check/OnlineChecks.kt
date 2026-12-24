@@ -1,5 +1,6 @@
 package com.dorp.darkonet.check
 
+import android.annotation.SuppressLint
 import android.net.DnsResolver
 import android.net.Network
 import kotlinx.coroutines.CompletableDeferred
@@ -92,6 +93,7 @@ class OnlineChecks(private val network: Network) {
     }
 
     /** Skips Android's DNS cache: old honest answers would hide a resolver that started lying a minute ago. */
+    @SuppressLint("WrongConstant") // The flags are bits that combine, but their annotation does not say so.
     private suspend fun lookUp(host: String): List<InetAddress> {
         val result = CompletableDeferred<List<InetAddress>>()
         val callback = object : DnsResolver.Callback<List<InetAddress>> {
